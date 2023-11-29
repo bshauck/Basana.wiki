@@ -2,6 +2,8 @@
 
 ## Invitations to join, rather than assigning
 
+## Other messaging between users
+
 ## Organizations
 
 ## Teams
