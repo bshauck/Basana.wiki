@@ -31,10 +31,43 @@
 
 ## Log Out
 
-* As a logged in user, I want to log out via an easy-to-find log out button on the navigation bar.
+* As a logged-in user, I want to log out via an easy-to-find log out button on the navigation bar.
 * While on any page of the site:
   * I can log out of my account and be redirected to a page displaying the application name and a way to log in again or sign up.
   * So that I can easily log out to keep my information secure.
+
+# Workspaces
+
+## Create Workspaces
+
+As a freshly signed-up, I want the system to create first 'My workspace' for me, so I may immediately create a Project.
+As a logged-in user, I want to be able to create additional Workspaces.
+When I'm on the /workspaces page:
+I should be able to click on the "create comment" button.
+I can write and submit a new comment on a Workspace.
+So that I can share my Workspaces with my friends about that Workspace.
+
+## Viewing Workspaces
+
+As a logged in or logged out user, I want to be able to view a selection of the most recent Workspaces on a Workspace.
+When I'm on the /workspaces page:
+I can view the ten most recently posted Workspaces.
+So that I can read and interact with the thoughts and memes of my friends.
+
+## Updating Workspaces
+
+As a logged-in user, I want to be able to edit my Workspaces by clicking an Edit button associated with the Workspace.
+When I'm on the /workspaces/:id, or /users/:id/workspaces pages:
+I can click "Edit" to make permanent changes to Workspaces that I have posted.
+So that I can fix any errors I make in my Workspaces.
+
+## Deleting Workspaces
+
+As a logged-in user, I want to be able to delete my workspaces by clicking a Delete button associated with the Workspace.
+When I'm on the /workspaces/:id, or /users/:id/workspaces pages:
+I can click "Delete" to permanently delete a Comment I have posted.
+So that when I realize I shouldn't have publicly said something, I can easily remove it.
+
 
 # Projects
 
@@ -52,53 +85,42 @@
 * When I'm on the /projects page:
 * I can view all Projects I have access to.
   * FUTURE: and choose how to filter what is shown: by public/private, by complete/incomplete, by public Project owner.
-So that I can read and interact with the thoughts and memes of my friends.
+* So that I can read and interact with the thoughts and memes of my friends.
 
-When I'm on the /fauxtweets/:id page:
-I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+When I'm on the /Projects/:id page:
+I can view the content of the Project, as well as the associated FauxWorkspaces and FauxLikes.
+So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxWorkspaces.
 
-## Updating FauxTweets
+## Updating Projects
 
-As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to FauxTweets I have posted.
-So that I can fix any errors I make in my FauxTweets.
+As a logged-in user, I want to be able to edit my Projects by clicking an Edit button associated with the Project anywhere that Project appears.
+When I'm on the /Projects, /Projects/:id, or /users/:id/Projects pages:
+I can click "Edit" to make permanent changes to Projects I have posted.
+So that I can fix any errors I make in my Projects.
 
-## Deleting FauxTweets
+## Deleting Projects
 
-As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-When I'm on the /fauxtweets, /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a FauxTweet I have posted.
+As a logged-in user, I want to be able to delete my Projects by clicking a Delete button associated with the Project anywhere that Project appears.
+When I'm on the /Projects, /Projects/:id, or /users/:id/Projects pages:
+I can click "Delete" to permanently delete a Project I have posted.
 So that when I realize I shouldn't have publicly said something, I can easily remove it.
 
-# Comments
+# Project Sections
 
-## Create Comments
+## Create Sections
 
-As a logged in user, I want to be able to post new comments.
-When I'm on the /fauxtweets page:
-I should be able to click on the "create comment" button.
-I can write and submit a new comment on a FauxTweet.
-So that I can share my comments with my friends about that FauxTweet.
+## Read Sections
 
-## Viewing Comments
+## Update Sections
 
-As a logged in or logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-When I'm on the /fauxtweets page:
-I can view the ten most recently posted comments.
-So that I can read and interact with the thoughts and memes of my friends.
+## Delete Sections
 
-## Updating Comments
+# Tasks
 
-As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Edit" to make permanent changes to comments that I have posted.
-So that I can fix any errors I make in my comments.
+## Create Tasks
 
-## Deleting Comments
+## Read Tasks
 
-As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-When I'm on the /fauxtweets/:id, or /users/:id/fauxtweets pages:
-I can click "Delete" to permanently delete a Comment I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+## Update Tasks
+
+## Delete Tasks
