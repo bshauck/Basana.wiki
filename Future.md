@@ -1,4 +1,4 @@
-## Notificiations
+## Notifications
 
 ## Invitations to join, rather than assigning
 
