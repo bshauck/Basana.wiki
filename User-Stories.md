@@ -40,34 +40,26 @@
 
 ## Create Workspaces
 
-As a freshly signed-up, I want the system to create first 'My workspace' for me, so I may immediately create a Project.
-As a logged-in user, I want to be able to create additional Workspaces.
-When I'm on the /workspaces page:
-I should be able to click on the "create comment" button.
-I can write and submit a new comment on a Workspace.
-So that I can share my Workspaces with my friends about that Workspace.
+* As a freshly signed-up, I want the system to create first 'My workspace' for me, so I may immediately create a Project.
+* As a logged-in user, I want to be able to create additional Workspaces.
+* From any page where I can access the profile button:
+   * I should be able to select Create workspace from the drop-down menu.
+   * I should be able to specify the name and initial members of that new workspace.
 
 ## Viewing Workspaces
 
-As a logged in or logged out user, I want to be able to view a selection of the most recent Workspaces on a Workspace.
-When I'm on the /workspaces page:
-I can view the ten most recently posted Workspaces.
-So that I can read and interact with the thoughts and memes of my friends.
+* As a logged-in user on any page where the Profile Menu button is accessible
+  * I want to be able to switch to any of my workspaces from the drop-down menu.
 
 ## Updating Workspaces
 
-As a logged-in user, I want to be able to edit my Workspaces by clicking an Edit button associated with the Workspace.
-When I'm on the /workspaces/:id, or /users/:id/workspaces pages:
-I can click "Edit" to make permanent changes to Workspaces that I have posted.
-So that I can fix any errors I make in my Workspaces.
+* As a logged-in user, I want to be able to edit my current workspace by clicking on the workspace in the Sidebar.
+* On the pop-p modal that comes up, I want to be able to update my current workspace name and save it.
 
 ## Deleting Workspaces
 
-As a logged-in user, I want to be able to delete my workspaces by clicking a Delete button associated with the Workspace.
-When I'm on the /workspaces/:id, or /users/:id/workspaces pages:
-I can click "Delete" to permanently delete a Comment I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
-
+* As a logged-in user, I want to be able to delete my current workspace (as long as it is not my last one) by selecting Delete Workspace from the Profile Menu buton drop-down menu.
+* This may only be done when no active projects remain in the workspace.
 
 # Projects
 
@@ -76,36 +68,26 @@ So that when I realize I shouldn't have publicly said something, I can easily re
 * As a logged-in user, I want to be able to create new Projects.
 * When I'm on the /projects/new page:
    * I can create a new Project, give it a name, and mark it either public or private.
-   * So I can create a new division of tasks to accomplish some goal.
+   * After saving, I'm on that Project page and can immediately start entering tasks.
 
 ## Viewing Projects
 
-* As a logged-in user, I want to be able to view the Projects I am part of.
-* As a logged-in user, I also want to be able to view the public Projects I am not part of.
-* When I'm on the /projects page:
-* I can view all Projects I have access to.
-  * FUTURE: and choose how to filter what is shown: by public/private, by complete/incomplete, by public Project owner.
-* So that I can read and interact with the thoughts and memes of my friends.
-
-When I'm on the /Projects/:id page:
-I can view the content of the Project, as well as the associated FauxWorkspaces and FauxLikes.
-So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxWorkspaces.
+* As a logged-in user, I want to be able to view the Projects I am part of, for my current Workspace.
+* As a logged-in user, I also want to be able to view the public Projects I am not part of but have access to through the Workspace.
+* When I'm on the /home page:
+* I can view all Projects I have access to within that workspace in the Sidebar; by clicking on them, I will go the task list for that Project.
 
 ## Updating Projects
 
-As a logged-in user, I want to be able to edit my Projects by clicking an Edit button associated with the Project anywhere that Project appears.
-When I'm on the /Projects, /Projects/:id, or /users/:id/Projects pages:
-I can click "Edit" to make permanent changes to Projects I have posted.
-So that I can fix any errors I make in my Projects.
+* As a logged-in user, I want to be able to edit my Projects by selecting Edit project from the drop down menu to the right of the Projec name at the top of the Project task list.
+* I can select "Edit project" to make permanent changes to Projects I have posted via a pop-up modal: the name, description, due date, or remove myself as the owner of the Project.
 
 ## Deleting Projects
 
-As a logged-in user, I want to be able to delete my Projects by clicking a Delete button associated with the Project anywhere that Project appears.
-When I'm on the /Projects, /Projects/:id, or /users/:id/Projects pages:
-I can click "Delete" to permanently delete a Project I have posted.
-So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged-in user, I want to be able to delete my Projects by choosing "Delete project" from the drop-down menu at the top of the Project task list.
+* I will get a confirmation dialog ensuring that is a purposeful selection before deletion is done. Part of deletion will be to delete any tasks associated with the Project.
 
-# Project Sections
+# Sections
 
 ## Create Sections
 
