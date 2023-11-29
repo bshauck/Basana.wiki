@@ -1,0 +1,27 @@
+## Notificiations
+
+## Invitations to join, rather than assigning
+
+## Organizations
+
+## Teams
+
+##Portfolios
+
+## Roles (giving different users different capabilities)
+
+## Tracking time estimates for tasks
+
+## Analyzing historical patterns of time estimate accuracies per user
+
+## Task
+
+## notion of interdependcncy between tasks
+
+## Archiving Projects
+
+### support multi-level subtasks
+### comments on tasks
+### followers for specific comments or tasks
+### users liking a task
+
