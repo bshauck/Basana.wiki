@@ -20,6 +20,8 @@
 
 ## Archiving Projects
 
+## Add additional views of a project besides the default list view: board, calendar, timeline.
+
 ### support multi-level subtasks
 ### comments on tasks
 ### followers for specific comments or tasks
