@@ -24,8 +24,20 @@
 
 ## Add additional views of a project besides the default list view: board, calendar, timeline.
 
+## Goals
+
+## Milestones
+
+## Liking Projects or Workspaces and having them appear in a special Starred Sidebar section 
+
+
 ### support multi-level subtasks
 ### comments on tasks
 ### followers for specific comments or tasks
 ### users liking a task
+
+
+
+
+
 
