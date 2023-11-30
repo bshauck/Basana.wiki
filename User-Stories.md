@@ -50,16 +50,19 @@
 
 * As a logged-in user on any page where the Profile Menu button is accessible
   * I want to be able to switch to any of my workspaces from the drop-down menu.
+  * And I can see details of the current workspace by clicking on it in the Sidebar.
 
 ## Updating Workspaces
 
-* As a logged-in user, I want to be able to edit my current workspace by clicking on the workspace in the Sidebar.
-* On the pop-up modal that comes up, I want to be able to update my current workspace name and save it.
+* As a logged-in user, I want to be able to edit the details of my current workspace.
+* After clicking on the workspace in the Sidebar, and getting to view the details in the main area:
+  * After the name of the workspace at the top, I will have a drop-down menu that lets me Edit workspace.
+  * On the pop-up modal that comes up, I want to be able to update my current workspace name and save it.
 
 ## Deleting Workspaces
 
-* As a logged-in user, I want to be able to delete my current workspace (as long as it is not my last one) by selecting Delete Workspace from the Profile Menu buton drop-down menu.
-* This may only be done when no active projects remain in the workspace.
+* As a logged-in user, I want to be able to delete my current workspace (but never my last one) by selecting Delete Workspace from the drop-down menu of the Workspace Main details page.
+* This may only be done when no rojects remain in the workspace.
 
 # Projects
 
@@ -79,7 +82,7 @@
 
 ## Updating Projects
 
-* As a logged-in user, I want to be able to edit my Projects by selecting Edit project from the drop down menu to the right of the Projec name at the top of the Project task list.
+* As a logged-in user, I want to be able to edit my Projects by selecting Edit project from the drop-down menu to the right of the Projec name at the top of the Project task list.
 * I can select "Edit project" to make permanent changes to Projects I have posted via a pop-up modal: the name, description, due date, or remove myself as the owner of the Project.
 
 ## Deleting Projects
