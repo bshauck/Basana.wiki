@@ -6,7 +6,7 @@
 
 ![Frame 1](https://github.com/bshauck/Basana/assets/132304441/4e95a9df-9284-43c1-a25a-a0ac45800282)
 
-##  Workspace Naub (star is placeholder for dropdown menu with Create/Edit/Delete Workspace)
+##  Workspace Main (star is placeholder for dropdown menu with Create/Edit/Delete Workspace)
 ![Group 2](https://github.com/bshauck/Basana/assets/132304441/4990c737-8f71-44ed-bc64-527fcd5cad42)
 
 ## Create/edit modal for Workspace
