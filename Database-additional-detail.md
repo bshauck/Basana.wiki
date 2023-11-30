@@ -86,9 +86,7 @@ dark-pink dark-green dark-blue dark-red dark-teal dark-brown dark-orange dark-pu
 * updatedAt: datetime
 * completed: boolean
 * approval_status: string (pending, approved, rejected, changes_requested) pending/approved === completed: false/true
-* completed_at: date | null
-* completed_by: integer fk user.id (marked it as completed_on)
-* due_on: datestring| null (not with due_at)
+* due_on: datestring | null
 
 
 
