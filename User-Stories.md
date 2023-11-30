@@ -54,7 +54,7 @@
 ## Updating Workspaces
 
 * As a logged-in user, I want to be able to edit my current workspace by clicking on the workspace in the Sidebar.
-* On the pop-p modal that comes up, I want to be able to update my current workspace name and save it.
+* On the pop-up modal that comes up, I want to be able to update my current workspace name and save it.
 
 ## Deleting Workspaces
 
