@@ -1,6 +1,3 @@
-![Database Schema](Basana.png)
-
-
-I am failing to find how to access files in my repo to display an image file. There is a file in the top-level repo directory called Basana.png which has the database schema within it.
 
 <img src="Basana.png"/>
+![Basana](https://github.com/bshauck/Basana/assets/132304441/426b353e-0c93-4824-82e5-1a37b1635e37)
